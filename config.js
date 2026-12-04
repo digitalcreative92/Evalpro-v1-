@@ -1,2 +1,1 @@
-// Pega aquí la dirección de tu servidor de códigos (termina en /exec), entre las comillas.
-const API_URL="";
+const API_URL="https://script.google.com/macros/s/TU_ID/exec"
